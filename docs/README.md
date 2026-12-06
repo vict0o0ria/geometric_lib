@@ -27,8 +27,4 @@ Please check out License Agreement for personal usage terms and limitations
 - Square: `P = 4a`
 - Triangle: `P = a + b + c`
 
-- Circle: P = 2πR
-- Rectangle: P = 2a + 2b
-- Square: P = 4a
-
 
